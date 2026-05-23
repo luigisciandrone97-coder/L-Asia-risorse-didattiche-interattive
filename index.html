@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asia & Storia - Hub Didattico Multimediale</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1e293b;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .soft-shadow {
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+        }
+        .card-hover:hover {
+            box-shadow: 0 10px 30px -5px rgba(99, 102, 241, 0.12);
+            border-color: #6366f1;
+        }
+        /* Stile overlay per il visualizzatore iFrame */
+        #liveViewerModal {
+            background: rgba(15, 23, 42, 0.95);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navigazione Superiore -->
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center h-16 items-center">
+                <div class="flex gap-8 text-sm font-medium text-slate-600">
+                    <a href="#presentazioni" class="hover:text-indigo-600 transition-colors">Presentazioni</a>
+                    <a href="#escaperooms" class="hover:text-indigo-600 transition-colors">Escape Rooms</a>
+                    <a href="#progetti" class="hover:text-indigo-600 transition-colors">Attività Speciali</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Eroe principale -->
+    <header class="py-16 bg-slate-50 border-b border-slate-100 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">
+                L'Asia
+            </h1>
+            <p class="text-lg text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
+                Risorse didattiche interattive, percorsi multimediali e sfide digitali per esplorare il continente asiatico e i suoi protagonisti.
+            </p>
+        </div>
+    </header>
+
+    <!-- Sezione 1: Presentazioni (Apertura esterna in nuova scheda) -->
+    <section id="presentazioni" class="max-w-7xl mx-auto px-4 py-16">
+        <div class="mb-10 flex items-center justify-between">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900 tracking-tight">Presentazioni Geografiche e Storiche</h2>
+                <div class="h-1 w-12 bg-indigo-500 mt-2 rounded-full"></div>
+            </div>
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">Nuova Scheda ↗</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- India -->
+            <a href="https://canva.link/8b1nbdo1a1emq8g" target="_blank" class="bg-white border border-slate-100 p-6 rounded-3xl soft-shadow card-hover transition-all group flex flex-col justify-between">
+                <div>
+                    <div class="text-3xl mb-4 text-center">🇮🇳</div>
+                    <h3 class="font-bold text-slate-900 mb-1 text-center group-hover:text-indigo-600 transition-colors">India</h3>
+                    <p class="text-xs text-slate-400 text-center mb-4">Studio del territorio, economia e società</p>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center mx-auto text-slate-400 group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-all">↗</div>
+            </a>
+
+            <!-- Cina -->
+            <a href="https://www.canva.com/design/DAG5zpByRX8/ZrRY7a6zJZ9eaMJSVPj2RQ/edit?utm_content=DAG5zpByRX8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="bg-white border border-slate-100 p-6 rounded-3xl soft-shadow card-hover transition-all group flex flex-col justify-between">
+                <div>
+                    <div class="text-3xl mb-4 text-center">🇨🇳</div>
+                    <h3 class="font-bold text-slate-900 mb-1 text-center group-hover:text-indigo-600 transition-colors">Cina</h3>
+                    <p class="text-xs text-slate-400 text-center mb-4">La millenaria potenza orientale</p>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center mx-auto text-slate-400 group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-all">↗</div>
+            </a>
+
+            <!-- Arabia Saudita -->
+            <a href="https://www.canva.com/design/DAG5zsWTVKQ/kLuMDDgl4KR1wLGNWY39nQ/edit?utm_content=DAG5zsWTVKQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" target="_blank" class="bg-white border border-slate-100 p-6 rounded-3xl soft-shadow card-hover transition-all group flex flex-col justify-between">
+                <div>
+                    <div class="text-3xl mb-4 text-center">🇸🇦</div>
+                    <h3 class="font-bold text-slate-900 mb-1 text-center group-hover:text-indigo-600 transition-colors">Arabia Saudita</h3>
+                    <p class="text-xs text-slate-400 text-center mb-4">Geopolitica e risorse energetiche</p>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center mx-auto text-slate-400 group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-all">↗</div>
+            </a>
+
+            <!-- Kuwait -->
+            <a href="https://docs.google.com/presentation/d/1QqKbIVAgR_l7tqBSP6r66wXm3EjNaiw_EJOZAoWDFlA/edit?usp=sharing" target="_blank" class="bg-white border border-slate-100 p-6 rounded-3xl soft-shadow card-hover transition-all group flex flex-col justify-between">
+                <div>
+                    <div class="text-3xl mb-4 text-center">🇰🇼</div>
+                    <h3 class="font-bold text-slate-900 mb-1 text-center group-hover:text-indigo-600 transition-colors">Kuwait</h3>
+                    <p class="text-xs text-slate-400 text-center mb-4">Le dinamiche economiche del Golfo</p>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center mx-auto text-slate-400 group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-all">↗</div>
+            </a>
+
+            <!-- Siria -->
+            <a href="https://docs.google.com/presentation/d/1OSMaMlEwliV7rUiB0H3DesEin_nFjMENWmj2JZW-oRM/edit?usp=sharing" target="_blank" class="bg-white border border-slate-100 p-6 rounded-3xl soft-shadow card-hover transition-all group flex flex-col justify-between">
+                <div>
+                    <div class="text-3xl mb-4 text-center">🇸🇾</div>
+                    <h3 class="font-bold text-slate-900 mb-1 text-center group-hover:text-indigo-600 transition-colors">Siria</h3>
+                    <p class="text-xs text-slate-400 text-center mb-4">Storia antica e scenari geopolitici</p>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center mx-auto text-slate-400 group-hover:bg-indigo-50 group-hover:text-indigo-600 transition-all">↗</div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Sezione 2: Tutte le Escape Room (Suddivise in sezioni e microsezioni) -->
+    <section id="escaperooms" class="bg-slate-50 border-y border-slate-100 py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
+                        <span class="w-10 h-10 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-xl">🔑</span> 
+                        Escape Rooms Didattiche
+                    </h2>
+                    <p class="text-slate-500 mt-2">Gioca direttamente sul portale a tutte le stanze dedicate a Stati e personaggi dell'Asia.</p>
+                </div>
+                <!-- Barra di ricerca -->
+                <div class="w-full md:w-auto">
+                    <input type="text" id="searchBar" onkeyup="filterEscapeRooms()" placeholder="Cerca stato o personaggio..." class="px-5 py-3 w-full md:w-80 bg-white border border-slate-200 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all shadow-sm">
+                </div>
+            </div>
+
+            <!-- CONTENITORE DELLE SEZIONI DETTAGLIATE -->
+            <div id="sections-wrapper" class="space-y-16">
+
+                <!-- GRUPPO 1: INDIA & GANDHI -->
+                <div class="escape-section" data-section-name="india gandhi">
+                    <div class="border-b border-slate-200 pb-4 mb-6">
+                        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                            <span class="text-2xl">🇮🇳</span> India e Mahatma Gandhi
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- India Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="india stato asia meridionale">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-xl">🇮🇳</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: India</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Risolvi enigmi geografici, storici e morfologici sul subcontinente indiano.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-India/', 'Escape Room: India')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                        <!-- Gandhi Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="gandhi personaggio storia pace india">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-amber-50 text-amber-600 text-xs font-semibold rounded-full uppercase tracking-wider">Personaggio</span>
+                                    <span class="text-xl">🕊️</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Gandhi</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Il cammino della non-violenza (Satyagraha) e la lotta pacifica per l'indipendenza.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Gandhi/', 'Escape Room: Gandhi')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GRUPPO 2: IRAN & KHAMENEI -->
+                <div class="escape-section" data-section-name="iran khamenei">
+                    <div class="border-b border-slate-200 pb-4 mb-6">
+                        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                            <span class="text-2xl">🇮🇷</span> Iran e l'Ayatollah Khamenei
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Iran Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="iran stato medio oriente persia">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-xl">🇮🇷</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Iran</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Dall'antica e gloriosa Persia alla Repubblica Islamica del 1979.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Iran/', 'Escape Room: Iran')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                        <!-- Khamenei Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="khamenei personaggio storia iran leader">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-amber-50 text-amber-600 text-xs font-semibold rounded-full uppercase tracking-wider">Personaggio</span>
+                                    <span class="text-xl">🕌</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Khamenei</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Studio teocratico e politico sulla guida suprema della Repubblica Islamica.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Khamenei/', 'Escape Room: Khamenei')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GRUPPO 3: SIRIA & AL JOLANI -->
+                <div class="escape-section" data-section-name="siria al jolani">
+                    <div class="border-b border-slate-200 pb-4 mb-6">
+                        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                            <span class="text-2xl">🇸🇾</span> Siria e Abu Mohammad al-Julani
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Siria Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="siria stato medio oriente damasco">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-xl">🇸🇾</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Siria</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">I misteri di una delle culle della civiltà e le drammatiche vicende contemporanee.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Siria/', 'Escape Room: Siria')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                        <!-- Al Jolani Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="al jolani julani personaggio siria leader">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-amber-50 text-amber-600 text-xs font-semibold rounded-full uppercase tracking-wider">Personaggio</span>
+                                    <span class="text-xl">👤</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Al-Jolani</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Approfondimento geopolitico sulla figura del leader siriano di HTS.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Al-Jolani-/', 'Escape Room: Al-Jolani')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GRUPPO 4: PAKISTAN & MALALA -->
+                <div class="escape-section" data-section-name="pakistan malala">
+                    <div class="border-b border-slate-200 pb-4 mb-6">
+                        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                            <span class="text-2xl">🇵🇰</span> Pakistan e Malala Yousafzai
+                        </h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Pakistan Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="pakistan stato asia meridionale islamabad">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-xl">🇵🇰</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Pakistan</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Un'indagine tra la valle dell'Indo e lo sviluppo geopolitico del paese.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Pakistan/', 'Escape Room: Pakistan')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                        <!-- Malala Escape Room -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="malala personaggio pakinstan diritti istruzione">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-amber-50 text-amber-600 text-xs font-semibold rounded-full uppercase tracking-wider">Personaggio</span>
+                                    <span class="text-2xl">🎓</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Escape Room: Malala Yousafzai</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Ripercorri l'eroico cammino della giovane attivista per il diritto universale all'istruzione.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Malala-Yousafzai/', 'Escape Room: Malala')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MICROSEZIONI INDIVIDUALI (ALTRE REALTÀ GEOPOLITICHE) -->
+                <div class="escape-section" data-section-name="microsezioni altri stati">
+                    <div class="border-b border-slate-200 pb-4 mb-8">
+                        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+                            <span class="text-2xl">🌍</span> Altre Realtà d'Asia e Medio Oriente
+                        </h3>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        
+                        <!-- Afghanistan -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="afghanistan stato asia centrale">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇦🇫</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Afghanistan</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Indaga le peripezie storiche e sociali di un crocevia montuoso fondamentale.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Afghanistan/', 'Escape Room: Afghanistan')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Corea del Nord -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="corea nord stato asia orientale pyongyang">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇰🇵</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Corea del Nord</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">I misteri geopolitici di Pyongyang e della penisola coreana divisa.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Corea-del-Nord/', 'Escape Room: Corea del Nord')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Corea del Sud -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="corea sud stato asia orientale seoul hallyu">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇰🇷</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Corea del Sud</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">L'incredibile miracolo economico sul fiume Han e l'onda culturale K-pop.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Corea-del-Sud/', 'Escape Room: Corea del Sud')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Iraq -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="iraq stato medio oriente baghdad">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇮🇶</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Iraq</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Dalle acque dei fiumi Tigri ed Eufrate ai moderni conflitti petroliferi.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Iraq/', 'Escape Room: Iraq')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Arabia Saudita -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="arabia saudita stato medio oriente riad">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇸🇦</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Arabia Saudita</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Il regno del petrolio e dei deserti, custode della Mecca.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Arabia-saudita/', 'Escape Room: Arabia Saudita')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Kuwait -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="kuwait stato medio oriente golfo persico">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇰🇼</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Kuwait</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Il piccolo stato custode di enormi riserve energetiche commerciali.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Kuwait/', 'Escape Room: Kuwait')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Cina -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="cina stato asia orientale pechino">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇨🇳</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Cina</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Dalla millenaria Grande Muraglia allo sviluppo economico planetario.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Cina/', 'Escape Room: Cina')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Giappone -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="giappone stato asia orientale tokyo">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇯🇵</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Giappone</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Tradizioni shogun e samurai immerse nell'avanguardia tecnologica di Tokyo.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Giappone/', 'Escape Room: Giappone')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                        <!-- Myanmar -->
+                        <div class="escape-card bg-white p-6 rounded-3xl border border-slate-100 soft-shadow flex flex-col justify-between" data-tags="myanmar stato birmania asia sudorientale">
+                            <div class="mb-6">
+                                <div class="flex justify-between items-center mb-4">
+                                    <span class="px-3 py-1 bg-indigo-50 text-indigo-600 text-xs font-semibold rounded-full uppercase tracking-wider">Stato</span>
+                                    <span class="text-2xl">🇲🇲</span>
+                                </div>
+                                <h4 class="text-lg font-bold text-slate-900 mb-2">Myanmar</h4>
+                                <p class="text-sm text-slate-500 leading-relaxed">Esplora i segreti buddisti e le tormentate vicende storiche della Birmania.</p>
+                            </div>
+                            <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Escaperoom-Myanmar/', 'Escape Room: Myanmar')" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm transition-all shadow-md shadow-indigo-100">
+                                Gioca nel Portale
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+            
+            <div id="noResultsMessage" class="hidden text-center py-12 text-slate-500 bg-white rounded-3xl border border-slate-100 mt-8">
+                Nessun'attività trovata per i criteri cercati. Prova a inserire un altro termine.
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione 3: Altri Progetti e Attività Speciali (Misti portale/nuova scheda) -->
+    <section id="progetti" class="max-w-7xl mx-auto px-4 py-24">
+        <div class="mb-12">
+            <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Attività Didattiche Speciali</h2>
+            <div class="h-1 w-12 bg-indigo-500 mt-2 rounded-full"></div>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <!-- Museo Digitale (Nuova scheda) -->
+            <div class="bg-white rounded-3xl p-8 border border-slate-100 soft-shadow flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-rose-50 text-rose-600 rounded-2xl flex items-center justify-center text-2xl mb-6">🖼️</div>
+                    <h3 class="text-xl font-extrabold text-slate-900 mb-3">Museo Digitale</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">Percorso interattivo sull'impatto della guerra. L'esposizione si apre in una nuova scheda esterna per facilitare la consultazione a schermo intero.</p>
+                </div>
+                <a href="https://padlet.com/luigisciandrone97/il-museo-digitale-sull-impatto-della-guerra-tfb0b6uvtyski6u8" target="_blank" class="flex items-center justify-center gap-2 w-full py-4 border-2 border-slate-100 hover:bg-slate-50 text-slate-900 rounded-2xl font-bold text-sm transition-all">
+                    Apri Museo ↗
+                </a>
+            </div>
+
+            <!-- Ascolto Attivo (Nuova scheda) -->
+            <div class="bg-white rounded-3xl p-8 border border-slate-100 soft-shadow flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-sky-50 text-sky-600 rounded-2xl flex items-center justify-center text-2xl mb-6">🎧</div>
+                    <h3 class="text-xl font-extrabold text-slate-900 mb-3">Ascolto Attivo</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-8">Esercitazione multimediale per l'apprendimento d'ascolto. La risorsa e le schede d'accompagnamento si aprono in una nuova scheda.</p>
+                </div>
+                <a href="https://docs.google.com/presentation/d/1k4NSkRuvTU8IANbCoJA8a9VWXAA0OB60_4xsu-DYub0/edit?usp=sharing" target="_blank" class="flex items-center justify-center gap-2 w-full py-4 border-2 border-slate-100 hover:bg-slate-50 text-slate-900 rounded-2xl font-bold text-sm transition-all">
+                    Inizia Attività ↗
+                </a>
+            </div>
+
+            <!-- Gamebook (Portale) -->
+            <div class="bg-indigo-600 rounded-3xl p-8 shadow-xl shadow-indigo-100 flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 bg-white/20 text-white rounded-2xl flex items-center justify-center text-2xl mb-6">📖</div>
+                    <h3 class="text-xl font-extrabold text-white mb-3">Sarajevo 1914</h3>
+                    <p class="text-indigo-100 text-sm leading-relaxed mb-8">Un entusiasmante romanzo interattivo a bivi (gamebook) sulla scintilla che cambiò le sorti del mondo. Gioca integrato nel portale.</p>
+                </div>
+                <button onclick="openLiveViewer('https://luigisciandrone97-coder.github.io/Gamebook-Sarajevo-1914/', 'Gamebook: Sarajevo 1914')" class="w-full py-4 bg-white text-indigo-600 hover:bg-indigo-50 rounded-2xl font-bold text-sm transition-all">
+                    Gioca nel Portale
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visualizzatore Overlay per Attività Interne (iFrame) -->
+    <div id="liveViewerModal" class="fixed inset-0 hidden z-[100] flex flex-col p-4 md:p-8">
+        <div class="w-full max-w-6xl mx-auto flex-1 bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col">
+            <div class="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50">
+                <div class="flex items-center gap-3">
+                    <div class="w-2 h-2 bg-indigo-500 rounded-full animate-pulse"></div>
+                    <h4 id="viewerTitle" class="text-sm font-bold text-slate-900 tracking-tight">Visualizzatore Attività</h4>
+                </div>
+                <button onclick="closeLiveViewer()" class="text-slate-400 hover:text-slate-900 transition-colors p-2 rounded-lg hover:bg-slate-100">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="flex-1 bg-slate-800 relative">
+                <iframe id="viewerIframe" class="w-full h-full border-none" src=""></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-100 text-center bg-white">
+        <p class="text-slate-400 text-xs">© 2026 - Hub Multimediale Didattico • Layout Sfondo Bianco Organizzato v3.0</p>
+    </footer>
+
+    <script>
+        // Gestione apertura overlay iFrame
+        function openLiveViewer(url, title) {
+            const modal = document.getElementById('liveViewerModal');
+            const iframe = document.getElementById('viewerIframe');
+            document.getElementById('viewerTitle').textContent = title;
+            
+            let targetUrl = url;
+            if (url.includes('docs.google.com/presentation')) {
+                targetUrl = url.replace(/\/edit.*/, '/embed');
+            }
+            
+            iframe.src = targetUrl;
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Chiusura overlay iFrame
+        function closeLiveViewer() {
+            const modal = document.getElementById('liveViewerModal');
+            const iframe = document.getElementById('viewerIframe');
+            modal.classList.add('hidden');
+            iframe.src = '';
+            document.body.style.overflow = '';
+        }
+
+        // Filtro di ricerca intelligente ed istantaneo con collasso delle sezioni vuote
+        function filterEscapeRooms() {
+            const query = document.getElementById('searchBar').value.toLowerCase().trim();
+            const sections = document.getElementsByClassName('escape-section');
+            const noResults = document.getElementById('noResultsMessage');
+            let overallVisibleCount = 0;
+
+            for (let s = 0; s < sections.length; s++) {
+                const section = sections[s];
+                const cards = section.getElementsByClassName('escape-card');
+                let visibleCardsInSection = 0;
+
+                for (let c = 0; c < cards.length; c++) {
+                    const card = cards[c];
+                    const tags = card.getAttribute('data-tags').toLowerCase();
+                    const cardTitle = card.querySelector('h4').textContent.toLowerCase();
+                    
+                    if (tags.includes(query) || cardTitle.includes(query)) {
+                        card.style.display = 'flex';
+                        visibleCardsInSection++;
+                        overallVisibleCount++;
+                    } else {
+                        card.style.display = 'none';
+                    }
+                }
+
+                // Nascondi l'intera intestazione di sezione se non ci sono elementi visibili al suo interno
+                if (visibleCardsInSection === 0) {
+                    section.style.display = 'none';
+                } else {
+                    section.style.display = 'block';
+                }
+            }
+
+            // Mostra o nascondi il messaggio di errore generale se non trovi nessun risultato
+            if (overallVisibleCount === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
